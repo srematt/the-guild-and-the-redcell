@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>The Guild &amp; The Red Cell</title>
+  <rect width="32" height="32" rx="6" fill="#0C0C0F"/>
+  <rect x="2" y="2" width="28" height="28" rx="4" fill="#16161D" stroke="#C800DF" stroke-width="2"/>
+  <path d="M16 6 L25 10 V17 C25 22.2 21.1 25.8 16 27 C10.9 25.8 7 22.2 7 17 V10 Z" fill="#0C0C0F" stroke="#00FF9C" stroke-width="2"/>
+  <path d="M16 7 V26 C20.4 24.8 24 21.5 24 17 V10.6 Z" fill="#E60076" fill-opacity="0.85"/>
+  <path d="M16 7 V26 C11.6 24.8 8 21.5 8 17 V10.6 Z" fill="#00FF9C" fill-opacity="0.85"/>
+</svg>

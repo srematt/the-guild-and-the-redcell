@@ -1,0 +1,43 @@
+# ==============================================================================
+# 🛡️ GUILD & RED CELL ORCHESTRATION CONFIG
+# ------------------------------------------------------------------------------
+# Description: Multi-agent roster pairing The Guild (build) & The Red Cell (audit)
+# Warning: ANY SENSITIVE DATA LIKE SECRETS KEYS OR TOKENS GO INTO API_KEYS.ZSH
+# Created: 2026-12-04
+# Platform: Cross-Platform
+# Owner: Matthew Evans
+# ==============================================================================
+
+[orchestration]
+name = "guild-redcell"
+max_review_cycles = 3
+
+[guild.master]
+model = "gemini-4-carbon"
+thinking_level = "high"
+prompt_file = "prompts/01-guild-master.md"
+mcp_endpoint = "guild-master-mcp"
+
+[guild.wrights.alpha]
+model = "gemini-4-neon"
+thinking_level = "xhigh"
+prompt_file = "prompts/02-guild-wright.md"
+mcp_endpoint = "guild-wright-mcp"
+
+[guild.wrights.beta]
+model = "claude-sonnet-5-5"
+effort = "high"
+prompt_file = "prompts/02-guild-wright.md"
+mcp_endpoint = "guild-wright-mcp"
+
+[red_cell.operator]
+model = "claude-opus-5-5"
+effort = "high"
+prompt_file = "prompts/03-redcell-operator.md"
+mcp_endpoint = "redcell-operator-mcp"
+
+[red_cell.cipher]
+model = "gemini-4-carbon"
+thinking_level = "high"
+prompt_file = "prompts/04-redcell-cipher.md"
+mcp_endpoint = "redcell-cipher-mcp"

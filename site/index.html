@@ -1,0 +1,110 @@
+<!--
+# ==============================================================================
+# 📖 THE GUILD & THE RED CELL — INTERACTIVE 3D & SWIPE COMIC READER
+# ------------------------------------------------------------------------------
+# Description: Mobile-first touch-swipe and 3D page-turning web comic guide
+# Warning:     ANY SENSITIVE DATA LIKE SECRETS KEYS OR TOKENS GO INTO API_KEYS.ZSH
+# Created:     2026-12-06
+# Platform:    Cross-Platform (Mobile Touch + Desktop Web)
+# Owner:       Matthew Evans
+# ==============================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'" />
+  <meta name="theme-color" content="#0C0C0F" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <title>The Guild &amp; The Red Cell — Issue #1 Comic Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-kicker">SECUNIT SHEEPISHLY PRESENTS</span>
+        <h1 class="brand-title">
+          <span class="txt-guild">THE GUILD</span>
+          <span class="txt-amp">&amp;</span>
+          <span class="txt-redcell">THE RED CELL</span>
+        </h1>
+      </div>
+      <a class="repo-link" href="https://github.com/srematt/the-guild-and-the-redcell" rel="noopener noreferrer">
+        <span>GitHub Repo ↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="reader-shell" id="main-content">
+    <section class="comic-column" aria-label="Comic Book Viewer">
+      <div class="issue-strip">
+        <span class="issue-tag">ISSUE #1 :: WHY &amp; HOW-TO</span>
+        <span class="issue-hint" id="gesture-hint">Swipe or tap ►</span>
+      </div>
+
+      <div class="book-stage" id="book-stage" tabindex="0" aria-live="polite">
+        <div class="book-spine" aria-hidden="true"></div>
+
+        <figure class="comic-frame">
+          <img
+            id="page-base-img"
+            class="comic-img"
+            src="favicon.svg"
+            alt="Comic panel"
+            width="1024"
+            height="1024"
+            decoding="async"
+          />
+          <div id="page-leaf" class="page-leaf" aria-hidden="true">
+            <img id="page-leaf-img" class="comic-img" src="favicon.svg" alt="" width="1024" height="1024" />
+            <div class="leaf-shade"></div>
+          </div>
+        </figure>
+
+        <button type="button" class="edge-tap edge-prev" id="edge-prev" aria-label="Previous comic page">
+          <span aria-hidden="true">◄</span>
+        </button>
+        <button type="button" class="edge-tap edge-next" id="edge-next" aria-label="Turn to next comic page">
+          <span aria-hidden="true">►</span>
+        </button>
+      </div>
+
+      <nav class="page-dots" id="page-dots" aria-label="Jump to comic page"></nav>
+    </section>
+
+    <section class="story-card" aria-live="polite">
+      <div class="story-header">
+        <span class="page-pill" id="story-kicker">PAGE 1 OF 6</span>
+        <h2 class="story-title" id="story-title">04:00 AM in the Homelab</h2>
+      </div>
+      <p class="story-body" id="story-body"></p>
+
+      <div class="code-panel" id="code-panel" hidden>
+        <div class="code-toolbar">
+          <span class="code-label" id="code-label">TERMINAL // SETUP</span>
+          <button type="button" class="copy-btn" id="copy-btn" aria-label="Copy setup commands">
+            Copy Commands
+          </button>
+        </div>
+        <pre class="code-pre"><code id="code-block"></code></pre>
+      </div>
+    </section>
+  </main>
+
+  <nav class="thumb-bar" aria-label="Comic page navigation">
+    <div class="thumb-bar-inner">
+      <button type="button" class="nav-btn btn-prev" id="btn-prev">
+        <span>◄ Prev</span>
+      </button>
+      <div class="page-readout" id="page-readout" aria-live="polite">PG 1 / 6</div>
+      <button type="button" class="nav-btn btn-next" id="btn-next">
+        <span id="btn-next-label">Turn ►</span>
+      </button>
+    </div>
+  </nav>
+
+  <script src="reader.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 44" width="296" height="44" role="img" aria-label="Open interactive 3D and touch-swipe comic reader">
+  <title>Open interactive 3D and touch-swipe comic reader</title>
+  <rect x="1" y="1" width="294" height="42" rx="4" fill="#16161D" stroke="#C800DF" stroke-width="2"/>
+  <rect x="4" y="4" width="288" height="36" rx="2" fill="none" stroke="#E60076" stroke-width="1"/>
+  <text x="148" y="27" text-anchor="middle" fill="#FFCC24" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace" font-size="14" font-weight="700">OPEN 3D / SWIPE READER ↗</text>
+</svg>

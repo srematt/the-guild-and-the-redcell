@@ -1,0 +1,27 @@
+{
+  "_comment": "Bifrost Virtual MCP Routing Configuration for The Guild & The Red Cell",
+  "virtual_mcps": {
+    "guild-master-mcp": {
+      "description": "Coordinator toolset: repo topology, git diff inspection, CONTEXT.xml state, and Kanzo task board",
+      "mode": "code_mode",
+      "servers": ["filesystem-read-context", "git-diff", "kanzo"]
+    },
+    "guild-wright-mcp": {
+      "description": "Engineer toolset: live documentation (Context7) and shadcn UI component registry",
+      "mode": "code_mode",
+      "servers": ["context7", "shadcn"]
+    },
+    "redcell-operator-mcp": {
+      "description": "Adversarial Reviewer toolset: strictly read-only git/AST diffs and live API verification",
+      "mode": "code_mode",
+      "read_only": true,
+      "servers": ["git-diff-readonly", "context7"]
+    },
+    "redcell-cipher-mcp": {
+      "description": "InfoSec Auditor toolset: deterministic SAST (Semgrep) and dependency CVE scanning (OSV)",
+      "mode": "code_mode",
+      "read_only": true,
+      "servers": ["semgrep", "osv-scanner"]
+    }
+  }
+}

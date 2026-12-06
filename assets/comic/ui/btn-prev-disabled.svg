@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 44" width="104" height="44" role="img" aria-label="First page (no previous page)">
+  <title>First page (no previous page)</title>
+  <rect x="1" y="1" width="102" height="42" rx="4" fill="#0C0C0F" stroke="#2A2A33" stroke-width="2"/>
+  <rect x="4" y="4" width="96" height="36" rx="2" fill="none" stroke="#16161D" stroke-width="1"/>
+  <text x="52" y="27" text-anchor="middle" fill="#484C56" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace" font-size="14" font-weight="700">◄ PREV</text>
+</svg>
