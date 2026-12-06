@@ -11,7 +11,7 @@
 -->
 
 <div align="center">
-  <img src="assets/hero/crt-homelab.png" alt="SecUnit Sheepishly Presents... The Guild &amp; The Red Cell" width="100%" />
+  <img src="assets/hero/dos-comic.png" alt="SecUnit Sheepishly Presents... The Guild &amp; The Red Cell" width="100%" />
 </div>
 
 # The Guild & The Red Cell
