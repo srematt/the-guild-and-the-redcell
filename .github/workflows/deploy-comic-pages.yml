@@ -1,7 +1,7 @@
 # ==============================================================================
 # 🚀 DEPLOY-COMIC-PAGES.YML — GITHUB PAGES 3D & SWIPE COMIC READER DEPLOYMENT
 # ------------------------------------------------------------------------------
-# Description: Bundles site/ and assets/comic/ and deploys to GitHub Pages
+# Description: Bundles site/, hero, and comic panels and deploys to GitHub Pages
 # Warning:     ANY SENSITIVE DATA LIKE SECRETS KEYS OR TOKENS GO INTO API_KEYS.ZSH
 # Created:     2026-12-06
 # Platform:    GitHub Actions (ubuntu-latest)
@@ -11,14 +11,16 @@
 name: Deploy Comic Reader to GitHub Pages
 
 on:
+  # Manual "Run workflow" button in GitHub -> Actions -> Deploy Comic Reader to GitHub Pages
+  workflow_dispatch: {}
   push:
     branches:
       - main
     paths:
       - "site/**"
       - "assets/comic/**"
+      - "assets/hero/dos-comic.png"
       - ".github/workflows/deploy-comic-pages.yml"
-  workflow_dispatch:
 
 permissions:
   contents: read
@@ -41,8 +43,9 @@ jobs:
 
       - name: Assemble static comic bundle
         run: |
-          mkdir -p _site/assets/comic
+          mkdir -p _site/assets/comic _site/assets/hero
           cp site/index.html site/styles.css site/reader.js site/favicon.svg _site/
+          cp assets/hero/dos-comic.png _site/assets/hero/
           cp assets/comic/page-0*.png _site/assets/comic/
 
       - name: Upload GitHub Pages artifact

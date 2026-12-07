@@ -40,12 +40,12 @@ By separating implementation from verification across distinct models, system pr
   <a href="docs/comic/page-02.md#comic"><img src="assets/comic/ui/btn-next.svg" alt="Turn to Page 2" height="44" /></a>
 </p>
 <p align="center">
-  <a href="https://srematt.github.io/the-guild-and-the-redcell/#page-1"><img src="assets/comic/ui/btn-3d-reader.svg" alt="Open interactive 3D and touch-swipe comic reader" height="44" /></a>
+  <a href="https://tgatrc.secunit.io/#page-1"><img src="assets/comic/ui/btn-3d-reader.svg" alt="Open interactive 3D and touch-swipe comic reader" height="44" /></a>
 </p>
 
 </div>
 
-> **04:00 AM, Node 1:** Letting a single coding agent write a feature, write its own tests, and cheerfully shout _"LGTM!!"_ on its own pull request is how hardcoded keys and subtle race conditions land in production. **Tap the comic panel or `TURN ►`** to flip through the 6-page intro and setup guide one page at a time—or launch the **[3D / Touch-Swipe Comic Reader](https://srematt.github.io/the-guild-and-the-redcell/)** on desktop or mobile!
+> **04:00 AM, Node 1:** Letting a single coding agent write a feature, write its own tests, and cheerfully shout _"LGTM!!"_ on its own pull request is how hardcoded keys and subtle race conditions land in production. **Tap the comic panel or `TURN ►`** to flip through the 6-page intro and setup guide one page at a time—or launch the **[3D / Touch-Swipe Comic Reader](https://tgatrc.secunit.io/)** on desktop or mobile!
 
 ---
 

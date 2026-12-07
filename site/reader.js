@@ -88,6 +88,20 @@
   const isLocalSiteSubdir = window.location.pathname.includes("/site/");
   const primaryPrefix = isLocalSiteSubdir ? "../assets/comic/" : "./assets/comic/";
   const fallbackPrefix = isLocalSiteSubdir ? "./assets/comic/" : "../assets/comic/";
+  const heroImg = document.getElementById("hero-banner-img");
+  if (heroImg) {
+    const primaryHero = isLocalSiteSubdir
+      ? "../assets/hero/dos-comic.png"
+      : "./assets/hero/dos-comic.png";
+    const fallbackHero = isLocalSiteSubdir
+      ? "./assets/hero/dos-comic.png"
+      : "../assets/hero/dos-comic.png";
+    heroImg.onerror = () => {
+      heroImg.onerror = null;
+      heroImg.src = fallbackHero;
+    };
+    heroImg.src = primaryHero;
+  }
 
   function resolveComicSrc(file) {
     return primaryPrefix + file;

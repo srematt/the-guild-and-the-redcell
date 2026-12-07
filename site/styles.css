@@ -132,6 +132,41 @@ body {
 }
 
 /* -----------------------------------------------------------------------------
+ * 🦸  DOS-COMIC HERO BANNER SHOWCASE
+ * -------------------------------------------------------------------------- */
+
+.hero-showcase {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 12px 0;
+}
+
+.hero-frame {
+  max-width: 640px;
+  margin: 0 auto;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid var(--border-dim);
+  background: var(--bg-void);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+.hero-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+@media (min-width: 900px) {
+  .hero-showcase {
+    padding: 18px 24px 0;
+  }
+}
+
+/* -----------------------------------------------------------------------------
  * 📖  MAIN COMIC BOOK STAGE & 3D PAGE LEAF
  * -------------------------------------------------------------------------- */
 

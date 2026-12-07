@@ -27,7 +27,7 @@
 </p>
 <p align="center">
   <a href="../../README.md"><img src="../../assets/comic/ui/btn-readme.svg" alt="Back to main README" height="44" /></a>
-  <a href="https://srematt.github.io/the-guild-and-the-redcell/#page-2"><img src="../../assets/comic/ui/btn-3d-compact.svg" alt="Open interactive 3D and swipe comic reader" height="44" /></a>
+  <a href="https://tgatrc.secunit.io/#page-2"><img src="../../assets/comic/ui/btn-3d-compact.svg" alt="Open interactive 3D and swipe comic reader" height="44" /></a>
 </p>
 
 </div>
